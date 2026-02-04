@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conversor de Unidades</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+
+<body>
+  <main class="app">
+    <section class="card">
+      <header class="top">
+        <h1>Conversor de Unidades</h1>
+        <p class="sub">Longitud • Peso • Temperatura</p>
+      </header>
+
+      <div class="row">
+        <label class="label">
+          Categoría
+          <select id="category" class="select">
+            <option value="length">Longitud</option>
+            <option value="weight">Peso</option>
+            <option value="temperature">Temperatura</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="grid">
+        <div class="panel">
+          <label class="label">
+            De
+            <select id="fromUnit" class="select"></select>
+          </label>
+
+          <label class="label">
+            Valor
+            <input id="fromValue" class="input" type="text" inputmode="decimal" placeholder="Ej: 12.5" />
+          </label>
+        </div>
+
+        <div class="swapWrap">
+          <button id="swapBtn" class="swapBtn" type="button" title="Intercambiar">⇄</button>
+        </div>
+
+        <div class="panel">
+          <label class="label">
+            A
+            <select id="toUnit" class="select"></select>
+          </label>
+
+          <label class="label">
+            Resultado
+            <input id="toValue" class="input" type="text" readonly />
+          </label>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <span id="hint" class="hint"></span>
+      </footer>
+    </section>
+  </main>
+
+  <script src="./js/script.js"></script>
+</body>
+
+</html>
